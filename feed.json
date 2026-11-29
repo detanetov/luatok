@@ -1,275 +1,281 @@
 {
-  "version_code": 2024702468,
+  "version_code": 2024702469,
   "patches": [
     {
+      "from": 2024702468,
+      "url": "luatok-2024702468-2024702469.luapatch",
+      "bytes": 4368427,
+      "sha256": "0eb451bc68ba63d524152f954e33a666ef673e9544bbbffe5f4b969712cd5efc"
+    },
+    {
       "from": 2024702467,
-      "url": "luatok-2024702467-2024702468.luapatch",
-      "bytes": 7139612,
-      "sha256": "2e8cc9762503d1c34770070c8ad6c7479a94478927f812f2b286d5c3fc848c35"
+      "url": "luatok-2024702467-2024702469.luapatch",
+      "bytes": 7140008,
+      "sha256": "fca450eeb81a873ba7fd8b5bdd87239000068010626a9361ad239f280afaeb36"
     },
     {
       "from": 2024702466,
-      "url": "luatok-2024702466-2024702468.luapatch",
-      "bytes": 9494368,
-      "sha256": "9c4ba3c55eeed1933a9a5884e17638676c1fcf7609b51c2558417225aaa25b09"
+      "url": "luatok-2024702466-2024702469.luapatch",
+      "bytes": 9494700,
+      "sha256": "8560c5291fb7d8afaefe952c140e6290fa21a5390292d313fee71f6580d8175f"
     },
     {
       "from": 2024702465,
-      "url": "luatok-2024702465-2024702468.luapatch",
-      "bytes": 9494368,
-      "sha256": "8220f31f3c17d8001e6adbc777b8386f8bef31cf00e09762d1edb072dbef3037"
+      "url": "luatok-2024702465-2024702469.luapatch",
+      "bytes": 9494700,
+      "sha256": "c9c4cff38caf72e2b19833019598c1cc013a8a349ece787a312301704594c37d"
     },
     {
       "from": 2024702464,
-      "url": "luatok-2024702464-2024702468.luapatch",
-      "bytes": 15707757,
-      "sha256": "9482cc6e8f40f28536252aa343342a336a394cf91c7ec020ed254b5c14468f02"
+      "url": "luatok-2024702464-2024702469.luapatch",
+      "bytes": 15708192,
+      "sha256": "f414415c7be2082f69aaf5a7e085e8d99b0781e4eeae806c3c19e0bdd2a4de52"
     },
     {
       "from": 2024702463,
-      "url": "luatok-2024702463-2024702468.luapatch",
-      "bytes": 18215373,
-      "sha256": "847b4e8621258824dc7c330fd0541124e5451c3df1cb2535bbe23d4e7bf6de4e"
+      "url": "luatok-2024702463-2024702469.luapatch",
+      "bytes": 18215676,
+      "sha256": "1d17500eea29464650e262aad814b210e401680dc6420c4b9ba85bd7ce45c758"
     },
     {
       "from": 2024702462,
-      "url": "luatok-2024702462-2024702468.luapatch",
-      "bytes": 18215369,
-      "sha256": "a154ad2871ca7abd2390895875fd1bb60a152998d0392b8a5354c3768dd84666"
+      "url": "luatok-2024702462-2024702469.luapatch",
+      "bytes": 18215674,
+      "sha256": "9e638cf09a8a56031c55525d8db5235dc3694d5a0ddc9d04cd20c6fadadf61ab"
     },
     {
       "from": 2024702461,
-      "url": "luatok-2024702461-2024702468.luapatch",
-      "bytes": 18215371,
-      "sha256": "63d8effda3fe39a2697dca3837691b398a9f616048ed3264a204c9a15a9381e2"
+      "url": "luatok-2024702461-2024702469.luapatch",
+      "bytes": 18215677,
+      "sha256": "101bb678e21bb8644f1e718ed2b9faab1a9ddee230b862c8b97b300646167fef"
     },
     {
       "from": 2024702460,
-      "url": "luatok-2024702460-2024702468.luapatch",
-      "bytes": 18215373,
-      "sha256": "dc58870dd42aa7b728f9796800fb87c852d2cc6db557f913b715581e019bf531"
+      "url": "luatok-2024702460-2024702469.luapatch",
+      "bytes": 18215676,
+      "sha256": "149965eb0753cb2773de2be2d769013c544ba728ac96eaffd566225828ce13aa"
     },
     {
       "from": 2024702459,
-      "url": "luatok-2024702459-2024702468.luapatch",
-      "bytes": 18215371,
-      "sha256": "2ac9e5b3208ec6cf6bb7b8f7f2bae51fc4d31ec82824c1ad86de1cb2af3932ae"
+      "url": "luatok-2024702459-2024702469.luapatch",
+      "bytes": 18215677,
+      "sha256": "57f386918c3487c5b07eb3cc2fdb99d385127699ec3e87e8c11c1a7143e869d6"
     },
     {
       "from": 2024702458,
-      "url": "luatok-2024702458-2024702468.luapatch",
-      "bytes": 18215371,
-      "sha256": "154b5acb78aa69b0eb1aa1b3cd08e2bca995ad5110d989b0859cc9bc7586f8df"
+      "url": "luatok-2024702458-2024702469.luapatch",
+      "bytes": 18215677,
+      "sha256": "bf9685c868da86611b7213aa3a433c8432dc1662508b2f14cf5cf265c3bfa33d"
     },
     {
       "from": 2024702457,
-      "url": "luatok-2024702457-2024702468.luapatch",
-      "bytes": 18215374,
-      "sha256": "26f9f708a2eec34c7a029af0c2053fda9cc9d7ed33929e4821237eeac26dc4ef"
+      "url": "luatok-2024702457-2024702469.luapatch",
+      "bytes": 18215676,
+      "sha256": "0bd4dca2298d15c4ee572f0fba01c896e098bacde4af27a2824b1be2803ec799"
     },
     {
       "from": 2024702456,
-      "url": "luatok-2024702456-2024702468.luapatch",
-      "bytes": 18215372,
-      "sha256": "5cf7a6857ae85ab8c01aa2d757dbf50205dd350721d34f270d269672adc35935"
+      "url": "luatok-2024702456-2024702469.luapatch",
+      "bytes": 18215676,
+      "sha256": "5baa1d27282dfd42f76d2c64a1a41a3f2148136493a6eb6febcf01bf3b6881fe"
     },
     {
       "from": 2024702455,
-      "url": "luatok-2024702455-2024702468.luapatch",
-      "bytes": 19786245,
-      "sha256": "e6cac572bff1c9a935cfd25ea304e557127493410f6be15cec8c77cdd850c7fa"
+      "url": "luatok-2024702455-2024702469.luapatch",
+      "bytes": 19786584,
+      "sha256": "d635c1e3afb1c21cd01873afac057805f2aade7c829eb7431a83591f030d1184"
     },
     {
       "from": 2024702454,
-      "url": "luatok-2024702454-2024702468.luapatch",
-      "bytes": 19786244,
-      "sha256": "5c9a81bdf6863a8da350112bb49a35aa42d6c10150cbacce9a8c2d9e1a79d21d"
+      "url": "luatok-2024702454-2024702469.luapatch",
+      "bytes": 19786584,
+      "sha256": "b2a3187fcbfc27ab46b3cf1717cff8db6163f660ff39efe130f883b24d25ee1c"
     },
     {
       "from": 2024702453,
-      "url": "luatok-2024702453-2024702468.luapatch",
-      "bytes": 19786245,
-      "sha256": "7ce37a516b85fbff848e2df14c1e84f47c9a10aa0f47634a55a6443df5f83dc3"
+      "url": "luatok-2024702453-2024702469.luapatch",
+      "bytes": 19786584,
+      "sha256": "7a1f2a8e68ad9d6d3f083d47722bea635724e927ddce46753d6dee8ef25424a3"
     },
     {
       "from": 2024702452,
-      "url": "luatok-2024702452-2024702468.luapatch",
-      "bytes": 19786246,
-      "sha256": "684a83a92f38a08bf5d68b4d0299a0d0440d69e2088032ccb0074b01fb787ad6"
+      "url": "luatok-2024702452-2024702469.luapatch",
+      "bytes": 19786579,
+      "sha256": "a7f3d9f6d02bb90ae00c80ee192dbe29e5f7253f8d57985b1b5ba43f04d79861"
     },
     {
       "from": 2024702451,
-      "url": "luatok-2024702451-2024702468.luapatch",
-      "bytes": 19786245,
-      "sha256": "e02b54c46677048780f032b85e83ecac61449866bf896dae526ff0365b899e74"
+      "url": "luatok-2024702451-2024702469.luapatch",
+      "bytes": 19786584,
+      "sha256": "e0f0bfc410b5d4245a78fb60714d5afaa7e038641b16f5f6e865f304e96ba835"
     },
     {
       "from": 2024702450,
-      "url": "luatok-2024702450-2024702468.luapatch",
-      "bytes": 19786244,
-      "sha256": "3cf7de76e795a67ca30a4031755eb3800193481f8d4e8e74c8d21041ebe1bd7a"
+      "url": "luatok-2024702450-2024702469.luapatch",
+      "bytes": 19786583,
+      "sha256": "6b7ed257c0fcd06e221b99e6b66444958a5435fb0b625c1d705107aef2fdb7b1"
     },
     {
       "from": 2024702449,
-      "url": "luatok-2024702449-2024702468.luapatch",
-      "bytes": 19786245,
-      "sha256": "e293f05f14f59e44561b26d238e8929cd2749ed20f246517d0a93cda34dda08b"
+      "url": "luatok-2024702449-2024702469.luapatch",
+      "bytes": 19786583,
+      "sha256": "51356d7c986a434a26a1a9d2aaa9eef4be495ed4cc45aafdc83f6d4f061bb925"
     },
     {
       "from": 2024702448,
-      "url": "luatok-2024702448-2024702468.luapatch",
-      "bytes": 21290387,
-      "sha256": "644e57a66fce9e4870325f0498fd9d2dc587c68d946d76a282c3f024bd250635"
+      "url": "luatok-2024702448-2024702469.luapatch",
+      "bytes": 21290673,
+      "sha256": "5971f05ac3c7a8054aff15a2b96dd6d7be4b9ed85f2bf8965dfdc0df2c2a93c0"
     },
     {
       "from": 2024702447,
-      "url": "luatok-2024702447-2024702468.luapatch",
-      "bytes": 21290386,
-      "sha256": "67e2c7b2e2ff93a3fe4b8e059580bd17a38da4dbaa53fa30573722e340b7a9cf"
+      "url": "luatok-2024702447-2024702469.luapatch",
+      "bytes": 21290673,
+      "sha256": "b9e33b852023df8dc5cac5bf61fdf79d0f7de1a96f3a8d8347bbef457f638afc"
     },
     {
       "from": 2024702446,
-      "url": "luatok-2024702446-2024702468.luapatch",
-      "bytes": 22011329,
-      "sha256": "fd2f38e78a23c1ddba03d97bac564a7faf9dd186602df0c466d48f99871c19f3"
+      "url": "luatok-2024702446-2024702469.luapatch",
+      "bytes": 22011709,
+      "sha256": "807e8b810192aecb5d07d44a77d30f007b5fb353a91513c43d0f476d69bab809"
     },
     {
       "from": 2024702445,
-      "url": "luatok-2024702445-2024702468.luapatch",
-      "bytes": 23337243,
-      "sha256": "486bff069f1ff21182998acb60772d4debbef50cf035a983cda2a331e0c87b97"
+      "url": "luatok-2024702445-2024702469.luapatch",
+      "bytes": 23337722,
+      "sha256": "65be4310d191f3442b0ca7d3920db0f5deecadd8e360380b156e16da8bc31887"
     },
     {
       "from": 2024702444,
-      "url": "luatok-2024702444-2024702468.luapatch",
-      "bytes": 23337243,
-      "sha256": "50cc6b1bc92e9a099a7039cfb8948b901834e4d1d1567c2b10349b9a9fff8434"
+      "url": "luatok-2024702444-2024702469.luapatch",
+      "bytes": 23337722,
+      "sha256": "afd0650f4a52973b058d302c1dac20f7fb961c8ab2ade8ef339aaa4265b3a661"
     },
     {
       "from": 2024702443,
-      "url": "luatok-2024702443-2024702468.luapatch",
-      "bytes": 23337243,
-      "sha256": "01ce20a8dffb43e9ae8dd8a279b312c9b767dc7a333b274735f918f895841e71"
+      "url": "luatok-2024702443-2024702469.luapatch",
+      "bytes": 23337722,
+      "sha256": "f1a46e84b4cda909f98ccf9928ba5fdf45c5998eadde949eb22a7a3d32f9a43f"
     },
     {
       "from": 2024702442,
-      "url": "luatok-2024702442-2024702468.luapatch",
-      "bytes": 23337243,
-      "sha256": "16d44949ffd6f9aefd61ca4a5a7ae48eff29c3c551662105b03468f240bac98a"
+      "url": "luatok-2024702442-2024702469.luapatch",
+      "bytes": 23337722,
+      "sha256": "b104a104d9dc092f3898dc88c3317abaf2cc87556b74b81bdbe34007e9f6e010"
     },
     {
       "from": 2024702441,
-      "url": "luatok-2024702441-2024702468.luapatch",
-      "bytes": 23337243,
-      "sha256": "b5aa9071b57f924c03a500c15a144269d5d850b2ac7b8ff6c1a4cf14ce804ef9"
+      "url": "luatok-2024702441-2024702469.luapatch",
+      "bytes": 23337722,
+      "sha256": "e76578d805f6c3a15776d50950e2f1bf7ab4a7ad3a0031b6720065d599d65fdb"
     },
     {
       "from": 2024702439,
-      "url": "luatok-2024702439-2024702468.luapatch",
-      "bytes": 23337243,
-      "sha256": "e9798dc608819418d268f787022b40211dc8567da935c8d793b9b3a353ea4e2e"
+      "url": "luatok-2024702439-2024702469.luapatch",
+      "bytes": 23337722,
+      "sha256": "2951b9711ad73b5289fa7e96f75f0d5aaaa14578ed710b52970f2828b7af8e50"
     },
     {
       "from": 2024702438,
-      "url": "luatok-2024702438-2024702468.luapatch",
-      "bytes": 23337243,
-      "sha256": "7e4ea166b0a0c2e9e481ed8674fe1843c3305fa2480c7c8e4ad4b32abe794272"
+      "url": "luatok-2024702438-2024702469.luapatch",
+      "bytes": 23337722,
+      "sha256": "46634773175505b7c304a330332fa039b8742dae8e4f9ddedb078dfab6b19395"
     },
     {
       "from": 2024702437,
-      "url": "luatok-2024702437-2024702468.luapatch",
-      "bytes": 23337243,
-      "sha256": "b18d1570821ff078bbebcff0c335a3f41b29aa5fa76a530b2803aa087d56eee2"
+      "url": "luatok-2024702437-2024702469.luapatch",
+      "bytes": 23337722,
+      "sha256": "ec8eaffc178e545a3814567326081b5523ebcc985b3cf527466a62f793e27931"
     },
     {
       "from": 2024702436,
-      "url": "luatok-2024702436-2024702468.luapatch",
-      "bytes": 23337243,
-      "sha256": "8275d110d34eee1bebba16d8fe28a11a624dd4ca9419331c76ccac0e95d906e0"
+      "url": "luatok-2024702436-2024702469.luapatch",
+      "bytes": 23337722,
+      "sha256": "e4081104f08b49e8c97ff962951ba06d2917bf433f27937ce2c95934f44fb6d7"
     },
     {
       "from": 2024702435,
-      "url": "luatok-2024702435-2024702468.luapatch",
-      "bytes": 23337243,
-      "sha256": "f7234a782e5218036aefde6a74a340e6e923bd971c2ea0820da8eb8c11143eef"
+      "url": "luatok-2024702435-2024702469.luapatch",
+      "bytes": 23337722,
+      "sha256": "2d302ca44a8d4f58e9f75de62295a8642d66a64beb26e7c91ae65195b4fc83ce"
     },
     {
       "from": 2024702434,
-      "url": "luatok-2024702434-2024702468.luapatch",
-      "bytes": 27826559,
-      "sha256": "28b5090ea4ac21cd0f3c5060daf11fdfa80df4055b2419394a110857fae411a3"
+      "url": "luatok-2024702434-2024702469.luapatch",
+      "bytes": 27826914,
+      "sha256": "2901be10fa8785829ba87369ec3b04f8f2b556741544fedddb5641bfd79fa2c4"
     },
     {
       "from": 2024702433,
-      "url": "luatok-2024702433-2024702468.luapatch",
-      "bytes": 27826559,
-      "sha256": "ba8378b19264628a7ce714038a62ff7240ecfacd6f24442ffa3df67542966c30"
+      "url": "luatok-2024702433-2024702469.luapatch",
+      "bytes": 27826914,
+      "sha256": "d7c26582a6203621464d1213376aa747210dbf0605735e725a3dd90a34364600"
     },
     {
       "from": 2024702432,
-      "url": "luatok-2024702432-2024702468.luapatch",
-      "bytes": 27826559,
-      "sha256": "39e46d1c9d0a4f54c916aaa38ec5d636eda12fdb32d6b9bbfe85e6d700a9b477"
+      "url": "luatok-2024702432-2024702469.luapatch",
+      "bytes": 27826914,
+      "sha256": "9acec56b77c88c25269a9120d5d1e1f541940290bdc64b87cf4dc2aeb4021ab0"
     },
     {
       "from": 2024702431,
-      "url": "luatok-2024702431-2024702468.luapatch",
-      "bytes": 27826559,
-      "sha256": "ded4978b350c217df37f4361f99a76c687ef7ded51ee0c92eb6d3e324fffc659"
+      "url": "luatok-2024702431-2024702469.luapatch",
+      "bytes": 27826914,
+      "sha256": "558d40dfb426ab04057e08abe06b881bca9ce14c44bca7b8b1e86a149bc29b2b"
     },
     {
       "from": 2024702430,
-      "url": "luatok-2024702430-2024702468.luapatch",
-      "bytes": 27826559,
-      "sha256": "78533ebba1b7cb3be42066f96efd6ed86ff35e3ada76edd60cdd64f2461dfbb6"
+      "url": "luatok-2024702430-2024702469.luapatch",
+      "bytes": 27826914,
+      "sha256": "04eccd84533fe6b2b787d88efd020ced08b2a12c40aaaf695cc020ab9e08d98f"
     },
     {
       "from": 2024702429,
-      "url": "luatok-2024702429-2024702468.luapatch",
-      "bytes": 27826559,
-      "sha256": "c2bfba263aef047ba6fab14fe61782a0048cae24e1867bb880ee0275844b0e85"
+      "url": "luatok-2024702429-2024702469.luapatch",
+      "bytes": 27826914,
+      "sha256": "0a776ecabb97a18717369c0f98a3ba31cecddfb619eda7964c47615854799064"
     },
     {
       "from": 2024702428,
-      "url": "luatok-2024702428-2024702468.luapatch",
-      "bytes": 28017923,
-      "sha256": "ce45abbe6f2d7190561c206a3eb63fe01fb96e17f456d6999ba6a6192f2b2803"
+      "url": "luatok-2024702428-2024702469.luapatch",
+      "bytes": 28018456,
+      "sha256": "b2f8d2c54acd487c1b2b1952fc043eaa2c5f6769413f10cdafc0326d0d983f84"
     },
     {
       "from": 2024702427,
-      "url": "luatok-2024702427-2024702468.luapatch",
-      "bytes": 31738608,
-      "sha256": "6601cb5841e63e8e4696fbebab47cfc64733429d39dd2a42ccad6827ee751ce4"
+      "url": "luatok-2024702427-2024702469.luapatch",
+      "bytes": 31738864,
+      "sha256": "84167040b3519fb6e43679efac0205d0b5eb5840fe2475585ddf9c9dd3d98ce4"
     },
     {
       "from": 2024702426,
-      "url": "luatok-2024702426-2024702468.luapatch",
-      "bytes": 31738608,
-      "sha256": "f50eb8c0e7d81bea62d95e9b42f9971773fb4a461206161dc8030f476c5f3b38"
+      "url": "luatok-2024702426-2024702469.luapatch",
+      "bytes": 31738864,
+      "sha256": "e4f82b96c1ffba1c1e8854e7a4af8583ce3bb6d3704cba669c366cb6cf2b1b9a"
     },
     {
       "from": 2024702425,
-      "url": "luatok-2024702425-2024702468.luapatch",
-      "bytes": 31738608,
-      "sha256": "bbf90b48bb4a3912c77f732f4bd313989888429b6e8a0d33f5d0e5321b386c82"
+      "url": "luatok-2024702425-2024702469.luapatch",
+      "bytes": 31738864,
+      "sha256": "41788e1770b556c56efc1274e99070ae5905bc0700e3d75fe7f27cb2dd9ba698"
     },
     {
       "from": 2024702424,
-      "url": "luatok-2024702424-2024702468.luapatch",
-      "bytes": 31738608,
-      "sha256": "5c69001f5b42b630e7137ac9a3acd35c399668da0547842cd57a60998fdbff4d"
+      "url": "luatok-2024702424-2024702469.luapatch",
+      "bytes": 31738864,
+      "sha256": "4d4d94b10cf5b5e2d53e18ee1c758e53eec2455aa883ed2f802bbc14e07851ae"
     },
     {
       "from": 2024702422,
-      "url": "luatok-2024702422-2024702468.luapatch",
-      "bytes": 31738608,
-      "sha256": "7e4bb8308d3607d7e1b38188f6b588ca26cd3d6162356e51cc9431e5ea7b1c03"
+      "url": "luatok-2024702422-2024702469.luapatch",
+      "bytes": 31738864,
+      "sha256": "3964916722b3cbbaadbddb87e964ddbe610085b817ee5e9f21b5fb89a074d23a"
     },
     {
       "from": 2024702421,
-      "url": "luatok-2024702421-2024702468.luapatch",
-      "bytes": 31738608,
-      "sha256": "ce400637185f903b3c478f34d969c7384692278b56da3d7cfe2d4407c4757cb4"
+      "url": "luatok-2024702421-2024702469.luapatch",
+      "bytes": 31738864,
+      "sha256": "00861c0bc784fa2bce33773fe5fa735dec6ff08f5d9fdaf5626bb91b57682a25"
     }
   ]
 }
