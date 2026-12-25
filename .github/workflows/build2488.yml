@@ -1,0 +1,24 @@
+name: Build verified LuaTok 2488 deltas
+on:
+  push:
+    branches: [luatok-build-2488]
+permissions:
+  contents: write
+jobs:
+  deltas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: bd3f96f0f1cf65b474f39c888ff0b442b9a9efe9
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /feed.json
+            /*-2024702487.luapatch
+            /*-2024702488.luapatch
+      - run: |
+          git fetch --depth=1 --filter=blob:none origin "$GITHUB_SHA"
+          git show "$GITHUB_SHA:luatok-2024702487-2024702488.luapatch" > luatok-2024702487-2024702488.luapatch
+          git show "$GITHUB_SHA:build2488.py" > "$RUNNER_TEMP/build.py"
+          python "$RUNNER_TEMP/build.py"
